@@ -1,6 +1,6 @@
 package com.matheus_biesek.spring_dependency_inversion.service;
 
-import com.matheus_biesek.spring_dependency_inversion.notification.Notifier;
+import com.matheus_biesek.spring_dependency_inversion.interfaces.Notifier;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

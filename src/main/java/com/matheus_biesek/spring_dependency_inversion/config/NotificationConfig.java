@@ -1,6 +1,6 @@
 package com.matheus_biesek.spring_dependency_inversion.config;
 
-import com.matheus_biesek.spring_dependency_inversion.notification.Notifier;
+import com.matheus_biesek.spring_dependency_inversion.interfaces.Notifier;
 import com.matheus_biesek.spring_dependency_inversion.notification.WhatsAppNotifier;
 import com.matheus_biesek.spring_dependency_inversion.notification.SmsNotifier;
 import com.matheus_biesek.spring_dependency_inversion.notification.GmailNotifier;

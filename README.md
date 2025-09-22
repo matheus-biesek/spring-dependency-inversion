@@ -13,8 +13,9 @@ O projeto usa um sistema de notificações simples para mostrar como:
 
 ```
 src/main/java/
+├── interfaces/
+│   └── Notifier.java           # Interface (abstração)
 ├── notification/
-│   ├── Notifier.java           # Interface (abstração)
 │   ├── WhatsAppNotifier.java   # Implementação concreta
 │   ├── SmsNotifier.java        # Implementação concreta
 │   └── GmailNotifier.java      # Implementação concreta
@@ -151,7 +152,7 @@ app.notifier.type=whatsapp
 
 | Requisito | ✅ Implementado | Arquivo/Localização |
 |-----------|----------------|---------------------|
-| Interface `Notifier` com `send(String message)` | ✅ | `notification/Notifier.java:15` |
+| Interface `Notifier` com `send(String message)` | ✅ | `interfaces/Notifier.java:15` |
 | Implementação `WhatsAppNotifier` | ✅ | `notification/WhatsAppNotifier.java` |
 | Implementação `SmsNotifier` | ✅ | `notification/SmsNotifier.java` |
 | Implementação `GmailNotifier` | ✅ | `notification/GmailNotifier.java` |

@@ -1,4 +1,4 @@
-package com.matheus_biesek.spring_dependency_inversion.notification;
+package com.matheus_biesek.spring_dependency_inversion.interfaces;
 
 /**
  * Interface que define o contrato para envio de notificações.
